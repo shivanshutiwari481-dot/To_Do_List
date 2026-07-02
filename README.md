@@ -47,7 +47,7 @@ Due dates and reminders
 Drag-and-drop task sorting
 👨‍💻 Author
 
-Anoop Sahu
+shivanshu tiwari
 
 📄 License
 
